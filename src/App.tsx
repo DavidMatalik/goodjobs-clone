@@ -84,7 +84,6 @@ function App() {
               <DetailsPage
                 loading={loading}
                 user={user}
-                searchedJobs={searchedJobs}
                 selectedJob={selectedJob}
                 favoriteJobs={favoriteJobs}
                 setFavoriteJobs={setFavoriteJobs}
@@ -96,11 +95,11 @@ function App() {
         />
         <Route
           path='/login'
-          element={handleLoading(<LoginPage setUser={setUser} />)}
+          element={handleLoading(<LoginPage />)}
         />
         <Route
           path='/register'
-          element={handleLoading(<RegistrationPage setUser={setUser} />)}
+          element={handleLoading(<RegistrationPage />)}
         />
         <Route
           path='/reset-password'
